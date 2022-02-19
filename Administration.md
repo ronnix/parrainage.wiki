@@ -18,3 +18,8 @@ Convention de nommage :
 2. Création du compte par un administrateur
 3. L'administrateur transmet les secrets à la personne en charge des formations
 4. La personne en charge de la formation transmet le compte au moment de la formation
+
+## Statut des parrainages :
+
+* Si parrainage pour Christiane, on passe en statut valide.
+* Si parrainage pour quelqu’un d’autre, on le passe en refusé et on ajoute les détails en commentaire.
