@@ -35,3 +35,7 @@ Il y a la possibilité de créer des groupes d'utilisateurs.trices avec des droi
 
 * Si parrainage pour Christiane, on passe en statut valide.
 * Si parrainage pour quelqu’un d’autre, on le passe en refusé et on ajoute les détails en commentaire.
+
+## Divers
+
+* Il y a la possibilité d'envoyer un mail rappel aux utilisateurs.trices, généré à partir d'un template.
