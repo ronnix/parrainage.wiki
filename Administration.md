@@ -21,5 +21,7 @@ Convention de nommage :
 
 ## Statut des parrainages :
 
+À partir des données du conseil constitutionnel :
+
 * Si parrainage pour Christiane, on passe en statut valide.
 * Si parrainage pour quelqu’un d’autre, on le passe en refusé et on ajoute les détails en commentaire.
