@@ -39,3 +39,4 @@ Il y a la possibilité de créer des groupes d'utilisateurs.trices avec des droi
 ## Divers
 
 * Il y a la possibilité d'envoyer un mail rappel aux utilisateurs.trices, généré à partir d'un template.
+* [Changement mot de passe](https://parrainages-2022.osc-fr1.scalingo.io/admin/password_change/)
