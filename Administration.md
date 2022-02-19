@@ -6,4 +6,6 @@ Il y a trois niveaux de comptes:
 
 1. Utilisateurs
 2. Statut équipe
-3. Administrateur 
+3. Administrateur
+
+## Création des comptes :
