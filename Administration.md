@@ -16,4 +16,5 @@ Convention de nommage :
 
 1. La personne fait une demande par mail à XXXXX@avectaubira.fr
 2. Création du compte par un administrateur
-2. Déplcament du mail dans un dossier : compte créé
+3. L'administrateur transmet les secrets à la personne en charge des formations
+4. La personne en charge de la formation transmet le compte au moment de la formation
