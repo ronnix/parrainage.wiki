@@ -12,7 +12,17 @@ Il y a trois niveaux de comptes:
 
 Convention de nommage :
 * Prénom + 3 premières lettres du nom
-* Aucun acent
+* Majuscule au prénom et première lettre du nom
+* Aucun accent
+
+Il y a la possibilité de créer des groupes d'utilisateurs.trices avec des droits particuliers : Pas utilisé pour l'instant.
+
+1. Cliquer sur Ajouter sur la ligne Utilisateurs
+<img src="https://user-images.githubusercontent.com/19731340/154803294-912d3671-1e08-420f-9873-93452fbc5176.png" width="450">
+
+2. 
+<img src="https://user-images.githubusercontent.com/19731340/154803152-7f5657bd-d1fb-4e1e-a1b4-77ebd5162d53.png" width="450">
+
 
 1. La personne fait une demande par mail à XXXXX@avectaubira.fr
 2. Création du compte par un administrateur
