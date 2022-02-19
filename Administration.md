@@ -9,3 +9,11 @@ Il y a trois niveaux de comptes:
 3. Administrateur
 
 ## Création des comptes :
+
+Convention de nommage :
+* Prénom + 3 premières lettres du nom
+* Aucun acent
+
+1. La personne fait une demande par mail à XXXXX@avectaubira.fr
+2. Création du compte par un administrateur
+2. Déplcament du mail dans un dossier : compte créé
