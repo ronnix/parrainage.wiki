@@ -2,11 +2,11 @@
 
 # Site web de coordination des recherches de parrainages.
 
-* [Pour me connecter c'est par ici](https://parrainages-2022.osc-fr1.scalingo.io/)
+* [Pour me connecter c'est par ici](https://parrainages.taubirapour2022.fr)
 
 # Marche à suivre avec le site web de coordination
 
-1. Demandez la création de votre compte par mail à XXXXXX@avectaubira.fr
+1. Demandez la création de votre compte par mail à jacques-olivier@protonmail.com
 2. Connectez-vous à l'aide des identifiants reçus.
 3. Compléter votre profil (menu en haut à droite)
 4. Affichez la liste des élus de votre département, triée par priorité
