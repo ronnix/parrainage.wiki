@@ -5,7 +5,9 @@ Accès : [Plateforme de recherche des parrainages](https://parrainages.taubirapo
 🔉  [Explication en audio ](https://user-images.githubusercontent.com/19731340/154959087-1a676584-ab1d-4bda-91ef-9d0770717232.mp4)
 
 Argumentaires :
-![argumentaire](https://user-images.githubusercontent.com/19731340/154959795-1cf615c3-8417-40f2-9279-ad3990fdf904.jpg)
+
+<img src="https://user-images.githubusercontent.com/19731340/154959795-1cf615c3-8417-40f2-9279-ad3990fdf904.jpg" width="450">
+
 
 ## Lettre aux Maires :
 📜[Lettre-aux-Maires-Christiane-Taubira.pdf](https://github.com/ronnix/parrainage/files/8109273/Lettre-aux-Maires-Christiane-Taubira.pdf)
