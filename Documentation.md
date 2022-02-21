@@ -4,6 +4,9 @@
 
 * [Pour me connecter c'est par ici](https://parrainages.taubirapour2022.fr)
 
+Besoin d'aide ? Soucis technique ? Vous pouvez contacter :
+
+<img src="https://user-images.githubusercontent.com/19731340/154961214-1e81441c-8c21-4452-bc94-d7864787c1bc.png" width="250">
 # Marche à suivre avec le site web de coordination
 
 1. Demandez la création de votre compte par mail à jacques-olivier@protonmail.com
