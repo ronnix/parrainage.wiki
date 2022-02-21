@@ -36,6 +36,10 @@ Sa candidature est celle d'une femme de gauche, aux convictions affirmées, mais
 ## Lettre aux Maires :
 📜[Lettre-aux-Maires-Christiane-Taubira.pdf](https://github.com/ronnix/parrainage/files/8109273/Lettre-aux-Maires-Christiane-Taubira.pdf)
 
+Lettre 1/3 : <img src="https://user-images.githubusercontent.com/19731340/155017592-f4bcfbd4-4a2b-4a21-ab56-6cb04730a7e7.png" width="150">
+Lettre 2/3 : <img src="https://user-images.githubusercontent.com/19731340/155017594-689750b5-8470-444a-bfb3-38e72885e0b6.png" width="150">
+Lettre 3/3 : <img src="https://user-images.githubusercontent.com/19731340/155017595-e0d9ffbf-6861-49ef-97e8-c36d86735508.png" width="150">
+
 ## Lettre aux conseillers :
 📜[LettreConseillers_Christiane-Taubira-2022.pdf](https://github.com/ronnix/parrainage/files/8109269/LettreConseillers_Christiane-Taubira-2022.pdf)
 
