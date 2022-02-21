@@ -35,6 +35,13 @@ Il y a la possibilité de créer des groupes d'utilisateurs.trices avec des droi
 
 * Si parrainage pour Christiane, on passe en statut valide.
 * Si parrainage pour quelqu’un d’autre, on le passe en refusé et on ajoute les détails en commentaire.
+## Export csv
+
+L’URL de base est https://parrainages.taubirapour2022.fr/csv/ et ensuite il y a différents filtres possibles :
+* https://parrainages.taubirapour2022.fr/csv/?status=nothing-done → statut = rien de fait + attribué à personne
+* https://parrainages.taubirapour2022.fr/csv/?status=done → statut = refusé, accepté ou validé
+* https://parrainages.taubirapour2022.fr/csv/?status=in-progress → le reste (statut rien fait mais attribué à quelqu’un, statut contacté, à recontacter, à recontacter par ChT, ou bloqué)
+* https://parrainages.taubirapour2022.fr/csv/?status=accepted → statut accepté ou validé
 
 ## Divers
 
