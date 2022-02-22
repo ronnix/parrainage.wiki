@@ -46,3 +46,6 @@ Lettre 3/3 : <img src="https://user-images.githubusercontent.com/19731340/155017
 
 # Divers
 
+* Qui peut parrainer ? [Fiche conseil constitionnel](https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/parrainer-un-candidat/qui-peut-parrainer-un-candidat.html)
+* Les résultats officiels : [Fiche conseil constitutionnel résultats officiels](https://presidentielle2022.conseil-constitutionnel.fr/les-parrainages.html)
+
