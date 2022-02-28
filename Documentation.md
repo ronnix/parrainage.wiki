@@ -27,6 +27,5 @@ Besoin d'aide ? Soucis technique ? Vous pouvez contacter :
   * Si l'élu accepte :
     * Passez le statut en “Parrainage accepté”
     * Demandez lui ses coordonnées email et téléphone privées/directes, saisissez les dans sa fiche
-    * Posez lui les questions ci-dessous (cf texte à copier-coller ci-dessous) et envoyez sa réponse à parrainages@avectaubira.fr
     * Faites suivre la promesse de parrainage reçue à parrainages@avectaubira.fr
 
