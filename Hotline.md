@@ -10,7 +10,7 @@
 Voici le déroulement par étapes :
 
 1️⃣ Pour vous inscrire rendez vous sur
-https://chat.whatsapp.com/CqosbjhAHTs2NEH49YBxGw
+XXXXXXXXXXXXXXXXXXXXXXXXXXXX
 Renseignez sur cette boucle votre nom + prénom + adresse mail, et patientez pour être réorientés vers la Hotline
 
 2️⃣ Une fois votre compte créé sur la plateforme, surveillez vos mails et connectez vous avec votre identifiant et votre mot de passe. Vous allez recevoir par message sur whatsapp la lettre de Christiane Taubira aux maires, l’argumentaire à utiliser pour vos entretiens.
@@ -21,6 +21,4 @@ Accédez ensuite à la boucle Hotline pour faire vos retours d’expérience, po
 📞 Pour accéder à la base de données 📞
 👉🏽 https://parrainages.taubirapour2022.fr/
 
-💪🏽 Formation tous les jours à 12h30 pour apprendre à utiliser l’outil et poser vos questions plus précises https://us02web.zoom.us/j/83076880927
-
-🆘 En cas de problème⁩ technique de connexion sur la plateforme contactez Jacques Olivier au 07 82 44 81 85
+💪🏽 Formation tous les jours à 12h30 pour apprendre à utiliser l’outil et poser vos questions plus précises XXXXXXXXXXXXXXXX
