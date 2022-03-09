@@ -1,9 +1,5 @@
 Accès : [Plateforme de recherche des parrainages](https://parrainages.taubirapour2022.fr/)
 
-Besoin d'aide ? Soucis technique ? Vous pouvez contacter :
-
-<img src="https://user-images.githubusercontent.com/19731340/154961214-1e81441c-8c21-4452-bc94-d7864787c1bc.png" width="250">
-
 * Explication à écouter pour la nouvelle plateforme :
 
 🔉  [Explication en audio ](https://user-images.githubusercontent.com/19731340/154959087-1a676584-ab1d-4bda-91ef-9d0770717232.mp4)
