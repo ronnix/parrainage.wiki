@@ -4,9 +4,7 @@
 
 * [Pour me connecter c'est par ici](https://parrainages.taubirapour2022.fr)
 
-Besoin d'aide ? Soucis technique ? Vous pouvez contacter :
 
-<img src="https://user-images.githubusercontent.com/19731340/154961214-1e81441c-8c21-4452-bc94-d7864787c1bc.png" width="250">
 
 # Marche à suivre avec le site web de coordination
 
@@ -27,5 +25,5 @@ Besoin d'aide ? Soucis technique ? Vous pouvez contacter :
   * Si l'élu accepte :
     * Passez le statut en “Parrainage accepté”
     * Demandez lui ses coordonnées email et téléphone privées/directes, saisissez les dans sa fiche
-    * Faites suivre la promesse de parrainage reçue à parrainages@avectaubira.fr
+    * Faites suivre la promesse de parrainage reçue à xxxxxxx@avectaubira.fr
 
