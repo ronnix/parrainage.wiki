@@ -5,6 +5,8 @@ Lors des élections législatives, les électeurs désignent les députés qui s
 Les élections législatives sont organisées les 12 et 19 juin 2022, soit deux mois après l’élection présidentielle.
 
 [Toutes les informations concernant les législatives](https://www.vie-publique.fr/questions-reponses/283409-legislatives-2022-lessentiel-en-questions-reponses)
+<br>
+![image](https://user-images.githubusercontent.com/19731340/157612852-2797814f-23fb-4096-af87-a936e04e72f5.png)
 
 [Cartographie des résultats des législatives de 2017](https://www.cartosport.com/legislatives/)
 
