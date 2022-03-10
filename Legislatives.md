@@ -10,6 +10,7 @@ Les élections législatives sont organisées les 12 et 19 juin 2022, soit deux 
 [Cartographie des résultats des législatives de 2017](https://www.cartosport.com/legislatives/)
 <br>
 <img src="https://user-images.githubusercontent.com/19731340/157612852-2797814f-23fb-4096-af87-a936e04e72f5.png" width="350">
+<br>
 [ Observatoire citoyen de l'activité parlementaire](https://www.nosdeputes.fr/)
 
 ## Cahier des charges
