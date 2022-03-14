@@ -37,6 +37,15 @@ Listes des données intéressantes pour la démarche de recherche de candidature
 Sources de données :
 [Data gouv élections]( https://www.data.gouv.fr/fr/pages/donnees-des-elections/)
 
+<br>
+Utilisation éventuelle avec CivicID de Civic Power :
+
+1. L'appli web demande de s'authentifier
+2. Si la personne n'a pas de compte CivicID, demande de création.
+3. Une fois que la personne a un compte elle s'authentifie
+4. La personne a accès à l'application, avec des paramètres (type de droits) gérés par l'application
+
+
 
 
 
